@@ -2,169 +2,174 @@
   const I18N = {
     ar: {
       skip: "تخطي إلى المحتوى",
-      brandSub: "منصة المهارات والمكتبة",
-      navExplorer: "البحث والفهرس",
-      navMetadata: "مختبر البيانات",
-      navStudio: "استوديو المهارات",
-      navDelivery: "Kindle و OPDS",
-      heroEyebrow: "مدمجة مع مهارات zlib · metadata · kindle · zlib-tui",
-      heroTitle: "مكتبتك الرقمية، من البحث حتى القارئ في مكان واحد.",
+      brandSub: "مكتبتك الرقمية",
+      navDiscover: "ابحث عن كتاب",
+      navShelf: "مكتبتي",
+      navFix: "رتّب بيانات كتابك",
+      navReader: "أرسل للقارئ",
+      devModeOff: "وضع المطور",
+      devModeOn: "إخفاء وضع المطور",
+      heroEyebrow: "كل أدوات المكتبة الرقمية في مكان واحد — بدون أي تعقيد",
+      heroTitle: "ابحث عن كتبك، رتّب ملفاتها، وأرسلها لقارئك بضغطة زر.",
       heroLead:
-        "منصة عملية مبنية على حزمة مهارات zlib: ابحث في الفهارس المفتوحة، افحص ملفات EPUB محلياً في متصفحك، ولّد أوامر CLI و MCP بدقة، وجهّز إعدادات Kindle و OPDS دون مغادرة الصفحة.",
-      heroBtnSearch: "ابدأ البحث عن كتاب",
-      heroBtnMeta: "افحص ملف EPUB محلياً",
-      shelfCaption: "أغلفة من مستودع zlib المرفق — ابحث أو انقر على أي كتاب لتوليد أوامره.",
-      expKicker: "01 · مهارة zlib",
-      expTitle: "مستكشف الكتب وتوليد أوامر البحث",
-      expDesc:
-        "بحث مباشر عبر Open Library و Google Books لاستخراج العناوين والمؤلفين و ISBN، مع توليد أمر zlib search المطابق.",
-      searchLabel: "ابحث بالعنوان أو المؤلف أو ISBN",
-      searchPlaceholder: "مثال: Designing Data-Intensive Applications أو ابن خلدون أو 9781449373320",
-      optAllFmt: "كل الصيغ",
+        "منصة مصممة للقرّاء: اكتشف الكتب واحفظها في قائمتك، أصلح عناوين ومؤلفي ملفات EPUB مباشرة وحمّل النسخة المرتبة، وتابع إرسالها إلى Kindle أو تطبيقات القراءة بكل سهولة.",
+      heroBtnSearch: "ابحث عن كتاب الآن",
+      heroBtnFix: "رتّب ملف EPUB",
+      sec1Kicker: "01 · البحث والاستكشاف",
+      sec1Title: "ابحث عن أي كتاب",
+      sec1Desc: "اكتب اسم الكتاب أو المؤلف أو رقم ISBN، ثم احفظه في مكتبتك أو استخدم بياناته لإصلاح ملفك.",
+      searchLabel: "اسم الكتاب أو المؤلف",
+      searchPlaceholder: "ابحث عن كتاب... مثال: ابن خلدون أو Atomic Habits",
+      srcOL: "المكتبة المفتوحة (Open Library)",
+      srcGB: "كتب جوجل (Google Books)",
       searchBtn: "بحث",
-      cliEquivalent: "الأمر المكافئ في zlib CLI:",
+      quickTopics: "اقتراحات سريعة:",
       copy: "نسخ",
       copied: "تم النسخ",
-      searching: "جاري البحث في الفهرس...",
-      noResults: "لم يتم العثور على نتائج مطابقة.",
-      searchErr: "تعذر الاتصال بالفهرس الآن. يمكنك نسخ أمر zlib search واستخدامه في الطرفية.",
-      resultsCount: "تم عرض {n} نتيجة",
-      copySearchCmd: "نسخ أمر البحث",
-      sendToMeta: "نقل لمختبر البيانات",
-      metaKicker: "02 · مهارة metadata",
-      metaTitle: "مختبر فحص ومطابقة البيانات الوصفية (EPUB)",
-      metaDesc:
-        "اقرأ ملف .epub محلياً داخل المتصفح دون رفعه لأي خادم، قارنه مع Open Library وفق خطوات مهارة metadata الأربع، وانسخ أمر التعديل الآمن.",
-      dropTitle: "اسحب ملف EPUB هنا أو انقر للاختيار",
-      dropSub: "يتم فحص الملف محلياً بالكامل (META-INF/container.xml → content.opf)",
-      fileHolds: "ما يحتويه الملف حالياً",
-      lookupOnline: "مطابقة عبر الإنترنت (Open Library)",
-      metaCmdBuilder: "منشئ أمر تعديل البيانات الوصفية",
-      lblFilePath: "مسار الملف",
-      lblTitle: "العنوان",
-      lblAuthor: "المؤلف",
-      lblIsbn: "ISBN",
-      lblDryRun: "معاينة آمنة أولاً (--dry-run / dry_run: true)",
-      studioKicker: "03 · حزمة .agents/skills",
-      studioTitle: "استوديو المهارات المدمجة",
-      studioDesc:
-        "استعرض المهارات الأربع المرفقة مع المشروع، ولّد الأوامر غير التفاعلية (Non-interactive JSON)، وافحص رموز الخروج ومعانيها.",
-      cmdStudioTitle: "مولّد أوامر zlib التفاعلي",
-      generatedCmd: "الأمر الناتج",
-      exitCodesTitle: "رموز الخروج المعتمدة في المهارة",
-      exit0: "نجاح العملية وإرجاع JSON صالح.",
-      exit3: "انتهت الجلسة: يجب تشغيل zlib login في الطرفية.",
-      exit4: "مشكلة شبكة أو نطاق: شغّل zlib doctor --json.",
-      exit5: "تم حفظ الكتاب لكن فشل الإرسال إلى Kindle/WeRead.",
-      exit130: "تم إلغاء العملية من المستخدم.",
-      skillFilesTitle: "مستعرض ملفات المهارات (SKILL.md)",
-      downloadSkill: "تحميل ملف المهارة",
-      copySkill: "نسخ النص",
-      delKicker: "04 · التوصيل والقراءة",
-      delTitle: "إعداد Kindle SMTP و OPDS",
-      delDesc:
-        "جهّز متغيرات البيئة اللازمة لإرسال الكتب إلى Kindle (مع التحقق من قيود الصيغ والأمان)، أو اربط قارئك عبر OPDS.",
-      kindleBuilder: "مولّد إعدادات Kindle SMTP",
-      smtpHost: "خادم SMTP",
-      smtpPort: "المنفذ (465 TLS / 587 STARTTLS)",
-      smtpUser: "بريد المرسل",
-      kindleAddr: "بريد Kindle المستلم",
-      kindleNote:
-        "تنبيه المهارة: أداة zlib kindle send ترفض ملفات MOBI وتتحقق من TLS/STARTTLS قبل الإرسال. لا تشارك كلمة مرور SMTP أبداً في المحادثات.",
-      opdsTitle: "البث المحلي للقراءات (OPDS) وتشخيص الشبكة",
-      opdsText:
-        "شغّل خادم OPDS المحلي لتصفح الكتب مباشرة من تطبيقات القراءة مثل KOReader أو Moon+ Reader أو KyBook:",
-      installTitle: "تثبيت أداة zlib",
-      footerCopy:
-        "Maktaba Z-Lib — منصة مخصصة مدمجة مع مهارات zlib، مبنية بـ HTML/CSS/JS خالصة ومستضافة على GitHub Pages."
+      searching: "جاري البحث...",
+      noResults: "لم نجد نتائج مطابقة. جرّب كتابة الاسم بشكل مختلف.",
+      searchErr: "تعذر الاتصال بالمكتبة الآن. حاول مرة أخرى بعد قليل.",
+      resultsCount: "تم العثور على {n} نتيجة",
+      saveToShelf: "حفظ في مكتبتي",
+      savedInShelf: "محفوظ ✓",
+      useDetails: "استخدم بياناته",
+      remove: "حذف",
+      sec2Kicker: "02 · قائمتك الشخصية",
+      sec2Title: "مكتبتي المحفوظة",
+      exportShelf: "تصدير القائمة (JSON)",
+      clearShelf: "مسح الكل",
+      shelfEmpty: "لم تحفظ أي كتاب بعد. اضغط على \"حفظ في مكتبتي\" على أي كتاب في نتائج البحث أعلاه.",
+      sec3Kicker: "03 · تصحيح بيانات الكتاب",
+      sec3Title: "رتّب بيانات ملف EPUB وحمّله فوراً",
+      sec3Desc: "إذا كان لديك ملف كتاب اسمه غير مرتب أو بدون مؤلف، اسحبه هنا لنعدّل بياناته داخل المتصفح ونجهز لك نسخة جديدة للتحميل مباشرة.",
+      dropTitle: "اسحب ملف الكتاب (.epub) هنا أو اضغط للاختيار",
+      dropSub: "خصوصية تامة: الملف لا يغادر جهازك أبداً",
+      currentDetails: "البيانات الموجودة داخل الملف",
+      autoFindMeta: "جلب البيانات الصحيحة تلقائياً",
+      editDetailsTitle: "تعديل البيانات وحفظ نسخة جديدة",
+      lblTitle: "عنوان الكتاب",
+      lblAuthor: "اسم المؤلف",
+      lblPublisher: "دار النشر",
+      lblIsbn: "رقم ISBN",
+      lblLang: "اللغة",
+      lblDate: "سنة النشر",
+      saveEpubBtn: "حفظ وتحميل الكتاب المعدّل (.epub)",
+      saveEpubHint: "اختر ملف EPUB أولاً لتفعيل زر التحميل المعدّل.",
+      saveEpubReady: "جاهز! يمكنك تعديل الحقول ثم الضغط على الزر لتحميل النسخة الجديدة.",
+      epubSavedOk: "تم حفظ البيانات الجديدة وتحميل الملف بنجاح!",
+      sec4Kicker: "04 · القراءة على أجهزتك",
+      sec4Title: "أرسل كتابك إلى Kindle أو تطبيقات القراءة",
+      sec4Desc: "خطوات واضحة وسريعة لقراءة كتبك على جهاز Kindle أو الهاتف دون أسلاك.",
+      kindleWebTitle: "الإرسال المباشر عبر Amazon",
+      kindleWebDesc: "أسهل طريقة دون إعدادات: ارفع ملف EPUB أو PDF مباشرة إلى صفحة Amazon الرسمية وسيصل لجهاز Kindle فوراً.",
+      openSendToKindle: "فتح صفحة Send to Kindle",
+      kindleMailTitle: "الإرسال عبر بريد Kindle",
+      kindleMailDesc: "أدخل بريد جهازك (@kindle.com) للتحقق من صيغة الملف وتجهيز رسالة إرسال سريعة من تطبيق بريدك.",
+      openEmailApp: "فتح تطبيق البريد",
+      appsTitle: "تطبيقات القراءة والمزامنة",
+      appsDesc: "لقراءة ملفات EPUB و PDF على الهاتف أو التابلت، نرشح تطبيقات تدعم المكتبات المفتوحة (OPDS):",
+      devPanelTitle: "أدوات المطور والوكلاء الذكيين (zlib CLI & Skills)",
+      fmtEpubOk: "صيغة EPUB مدعومة ومفضلة لدى Kindle.",
+      fmtPdfOk: "صيغة PDF مدعومة على أجهزة Kindle.",
+      fmtMobiWarn: "تنبيه: خدمة Kindle لم تعد تدعم إرسال ملفات MOBI؛ يُنصح بصيغة EPUB.",
+      footerCopy: "Maktaba — منصة القراءة الذكية المدمجة مع مهارات zlib و metadata و kindle."
     },
     en: {
       skip: "Skip to content",
-      brandSub: "Skills & Library Platform",
-      navExplorer: "Book Explorer",
-      navMetadata: "Metadata Lab",
-      navStudio: "Skill Studio",
-      navDelivery: "Kindle & OPDS",
-      heroEyebrow: "Powered by zlib · metadata · kindle · zlib-tui skills",
-      heroTitle: "Your digital library, from discovery to e-reader in one place.",
+      brandSub: "Your Digital Library",
+      navDiscover: "Find Books",
+      navShelf: "My Library",
+      navFix: "Fix Book Info",
+      navReader: "Send to Reader",
+      devModeOff: "Developer Mode",
+      devModeOn: "Hide Dev Mode",
+      heroEyebrow: "All your digital library tools in one place — zero complexity",
+      heroTitle: "Find books, organize your files, and send them to your reader in one click.",
       heroLead:
-        "A practical web platform built on the zlib skill suite: search open catalogs, inspect local EPUB metadata right in your browser, generate exact CLI & MCP commands, and configure Kindle and OPDS delivery.",
+        "Built for everyday readers: discover books and save them to your reading list, fix missing EPUB titles and authors right in your browser and download the clean file, or send books to Kindle.",
       heroBtnSearch: "Search Books",
-      heroBtnMeta: "Inspect Local EPUB",
-      shelfCaption: "Covers from the bundled zlib repository — search or pick any book to generate commands.",
-      expKicker: "01 · zlib skill",
-      expTitle: "Book Explorer & Search Command Builder",
-      expDesc:
-        "Live search across Open Library and Google Books for titles, authors, years, and ISBNs with matching zlib search commands.",
-      searchLabel: "Search by title, author, or ISBN",
-      searchPlaceholder: "e.g. Designing Data-Intensive Applications, Ibn Khaldun, or 9781449373320",
-      optAllFmt: "All formats",
+      heroBtnFix: "Fix an EPUB File",
+      sec1Kicker: "01 · Search & Discover",
+      sec1Title: "Find Any Book",
+      sec1Desc: "Search by title, author, or ISBN, then save books to your library or use their details to fix your file.",
+      searchLabel: "Book title or author",
+      searchPlaceholder: "Search a book... e.g. Atomic Habits or Ibn Khaldun",
+      srcOL: "Open Library",
+      srcGB: "Google Books",
       searchBtn: "Search",
-      cliEquivalent: "Equivalent zlib CLI command:",
+      quickTopics: "Quick picks:",
       copy: "Copy",
       copied: "Copied",
-      searching: "Searching catalog...",
-      noResults: "No matching books found.",
-      searchErr: "Catalog request failed. You can still copy and run the zlib search command in your terminal.",
-      resultsCount: "Showing {n} results",
-      copySearchCmd: "Copy search cmd",
-      sendToMeta: "Send to Metadata Lab",
-      metaKicker: "02 · metadata skill",
-      metaTitle: "Local EPUB Metadata Workbench",
-      metaDesc:
-        "Read any .epub locally in your browser without uploading, compare against Open Library using the 4-step metadata workflow, and copy safe edit commands.",
+      searching: "Searching...",
+      noResults: "No matching books found. Try a different query.",
+      searchErr: "Could not reach the catalog right now. Please try again shortly.",
+      resultsCount: "Found {n} results",
+      saveToShelf: "Save to Library",
+      savedInShelf: "Saved ✓",
+      useDetails: "Use details",
+      remove: "Remove",
+      sec2Kicker: "02 · Personal Reading List",
+      sec2Title: "My Saved Library",
+      exportShelf: "Export List (JSON)",
+      clearShelf: "Clear All",
+      shelfEmpty: "No saved books yet. Click \"Save to Library\" on any book in the search results above.",
+      sec3Kicker: "03 · Fix Book Details",
+      sec3Title: "Fix EPUB Metadata & Download Immediately",
+      sec3Desc: "Drop any messy .epub file here to edit its title, author, or ISBN right in your browser and download the updated copy.",
       dropTitle: "Drop an EPUB file here or click to choose",
-      dropSub: "Parsed 100% locally in your browser (META-INF/container.xml → content.opf)",
-      fileHolds: "What the file currently holds",
-      lookupOnline: "Lookup Online (Open Library)",
-      metaCmdBuilder: "Metadata Edit Command Builder",
-      lblFilePath: "File path",
-      lblTitle: "Title",
+      dropSub: "100% private: your file never leaves your device",
+      currentDetails: "Current Details in File",
+      autoFindMeta: "Auto-Find Correct Details",
+      editDetailsTitle: "Edit Details & Save New Copy",
+      lblTitle: "Book Title",
       lblAuthor: "Author",
+      lblPublisher: "Publisher",
       lblIsbn: "ISBN",
-      lblDryRun: "Dry-run preview first (--dry-run / dry_run: true)",
-      studioKicker: "03 · .agents/skills bundle",
-      studioTitle: "Integrated Skill Studio",
-      studioDesc:
-        "Inspect all four bundled SKILL.md files, build non-interactive JSON commands, and check standard exit codes.",
-      cmdStudioTitle: "Interactive zlib Command Builder",
-      generatedCmd: "Generated command",
-      exitCodesTitle: "Skill Exit Codes",
-      exit0: "Success with valid JSON output.",
-      exit3: "Authentication required: run zlib login in your terminal.",
-      exit4: "Network or mirror error: run zlib doctor --json.",
-      exit5: "Book saved, but Kindle/WeRead delivery failed.",
-      exit130: "Cancelled by user.",
-      skillFilesTitle: "Skill File Viewer (SKILL.md)",
-      downloadSkill: "Download SKILL.md",
-      copySkill: "Copy text",
-      delKicker: "04 · Delivery & Reading",
-      delTitle: "Kindle SMTP & OPDS Setup",
-      delDesc:
-        "Configure environment variables for Kindle delivery (with format and TLS checks) or connect your e-reader via OPDS.",
-      kindleBuilder: "Kindle SMTP Config Builder",
-      smtpHost: "SMTP Host",
-      smtpPort: "Port (465 TLS / 587 STARTTLS)",
-      smtpUser: "Sender Email",
-      kindleAddr: "Kindle Recipient Email",
-      kindleNote:
-        "Skill rule: zlib kindle send rejects MOBI files and enforces TLS/STARTTLS. Never share your SMTP password in chat.",
-      opdsTitle: "Local OPDS Server & Network Diagnostics",
-      opdsText:
-        "Start the local OPDS feed to browse and download books directly from KOReader, Moon+ Reader, or KyBook:",
-      installTitle: "Install zlib CLI",
-      footerCopy:
-        "Maktaba Z-Lib — Custom platform integrated with zlib skills, built with plain HTML/CSS/JS and hosted on GitHub Pages."
+      lblLang: "Language",
+      lblDate: "Year",
+      saveEpubBtn: "Save & Download Fixed Book (.epub)",
+      saveEpubHint: "Select an EPUB file first to enable downloading the fixed copy.",
+      saveEpubReady: "Ready! Edit any field above, then click to download your fixed EPUB.",
+      epubSavedOk: "Metadata updated and fixed EPUB downloaded!",
+      sec4Kicker: "04 · Read Anywhere",
+      sec4Title: "Send to Kindle or Reading Apps",
+      sec4Desc: "Simple, wire-free ways to read your books on Kindle, phone, or tablet.",
+      kindleWebTitle: "Direct Upload via Amazon",
+      kindleWebDesc: "Easiest option with zero setup: upload your EPUB or PDF on Amazon's official page to deliver it straight to Kindle.",
+      openSendToKindle: "Open Send to Kindle",
+      kindleMailTitle: "Send via Kindle Email",
+      kindleMailDesc: "Enter your @kindle.com address to check format compatibility and open a ready-to-send email.",
+      openEmailApp: "Open Email App",
+      appsTitle: "Recommended Reading Apps",
+      appsDesc: "For reading EPUB and PDF files on phone or tablet with open library (OPDS) support:",
+      devPanelTitle: "Developer & AI Agent Tools (zlib CLI & Skills)",
+      fmtEpubOk: "EPUB is supported and recommended for Kindle.",
+      fmtPdfOk: "PDF is supported on Kindle.",
+      fmtMobiWarn: "Note: Amazon Send to Kindle no longer supports MOBI. Use EPUB instead.",
+      footerCopy: "Maktaba — Smart reading platform integrated with zlib, metadata, and kindle skills."
     }
   };
 
   let currentLang = localStorage.getItem("zlib_lang") || "ar";
   let currentTheme = localStorage.getItem("zlib_theme") || "light";
+  let devMode = localStorage.getItem("zlib_dev_mode") === "1";
+  let savedShelf = JSON.parse(localStorage.getItem("zlib_shelf") || "[]");
 
   function applyTheme(theme) {
     currentTheme = theme;
     document.documentElement.setAttribute("data-theme", theme);
     localStorage.setItem("zlib_theme", theme);
+  }
+
+  function applyDevMode(enabled) {
+    devMode = enabled;
+    localStorage.setItem("zlib_dev_mode", enabled ? "1" : "0");
+    document.body.classList.toggle("dev-mode", enabled);
+    const btn = document.getElementById("dev-toggle");
+    if (btn) {
+      btn.setAttribute("aria-pressed", String(enabled));
+      btn.querySelector("span").textContent = enabled ? I18N[currentLang].devModeOn : I18N[currentLang].devModeOff;
+    }
   }
 
   function applyLang(lang) {
@@ -184,18 +189,22 @@
     });
     const badge = document.querySelector(".lang-badge");
     if (badge) badge.textContent = lang === "ar" ? "EN" : "عربي";
+    applyDevMode(devMode);
+    updateKindleHelper();
+    renderShelf();
     renderStudioParams();
   }
 
   document.getElementById("lang-toggle").addEventListener("click", () => {
     applyLang(currentLang === "ar" ? "en" : "ar");
   });
-
   document.getElementById("theme-toggle").addEventListener("click", () => {
     applyTheme(currentTheme === "light" ? "dark" : "light");
   });
+  document.getElementById("dev-toggle").addEventListener("click", () => {
+    applyDevMode(!devMode);
+  });
 
-  // Copy helper
   document.addEventListener("click", async (e) => {
     const btn = e.target.closest(".btn-copy[data-copy-target]");
     if (!btn) return;
@@ -205,66 +214,74 @@
       await navigator.clipboard.writeText(target.textContent);
       const orig = btn.textContent;
       btn.textContent = I18N[currentLang].copied;
-      setTimeout(() => {
-        btn.textContent = orig;
-      }, 1400);
-    } catch {
-      // Clipboard blocked
-    }
+      setTimeout(() => (btn.textContent = orig), 1400);
+    } catch {}
   });
 
-  // 1. Book Explorer
+  // 1. Search & Saved Shelf
   const searchForm = document.getElementById("search-form");
   const searchInput = document.getElementById("search-input");
-  const extFilter = document.getElementById("ext-filter");
   const sourceFilter = document.getElementById("source-filter");
   const liveSearchCmd = document.getElementById("live-search-cmd");
   const searchStatus = document.getElementById("search-status");
   const searchResults = document.getElementById("search-results");
+  const shelfGrid = document.getElementById("shelf-grid");
+  const shelfEmpty = document.getElementById("shelf-empty");
 
-  function updateSearchCmd() {
-    const q = (searchInput.value || "Designing Data-Intensive Applications").trim();
-    const ext = extFilter.value ? ` --ext ${extFilter.value}` : "";
-    liveSearchCmd.textContent = `zlib search "${q.replace(/"/g, '\\"')}"${ext} --json --count 10`;
+  function saveShelfToStorage() {
+    localStorage.setItem("zlib_shelf", JSON.stringify(savedShelf));
+    renderShelf();
   }
 
-  searchInput.addEventListener("input", updateSearchCmd);
-  extFilter.addEventListener("change", updateSearchCmd);
+  function isBookSaved(book) {
+    return savedShelf.some((b) => b.title === book.title && b.author === book.author);
+  }
 
-  function renderBooks(items) {
-    searchResults.innerHTML = "";
-    if (!items.length) {
-      searchStatus.textContent = I18N[currentLang].noResults;
-      return;
+  function renderShelf() {
+    const countEl = document.getElementById("nav-shelf-count");
+    if (countEl) countEl.textContent = String(savedShelf.length);
+
+    shelfGrid.innerHTML = "";
+    shelfEmpty.classList.toggle("hidden", savedShelf.length > 0);
+    for (let i = 0; i < savedShelf.length; i++) {
+      const book = savedShelf[i];
+      const card = createBookCard(book, {
+        inShelf: true,
+        onRemove: () => {
+          savedShelf.splice(i, 1);
+          saveShelfToStorage();
+        }
+      });
+      shelfGrid.appendChild(card);
     }
-    searchStatus.textContent = I18N[currentLang].resultsCount.replace("{n}", String(items.length));
-    for (const book of items) {
-      const card = document.createElement("article");
-      card.className = "book-card";
+  }
 
-      const top = document.createElement("div");
-      top.className = "book-top";
+  function createBookCard(book, opts = {}) {
+    const card = document.createElement("article");
+    card.className = "book-card";
 
-      if (book.cover) {
-        const img = document.createElement("img");
-        img.className = "book-thumb";
-        img.src = book.cover;
-        img.alt = book.title;
-        img.loading = "lazy";
-        top.appendChild(img);
-      }
+    const top = document.createElement("div");
+    top.className = "book-top";
+    if (book.cover) {
+      const img = document.createElement("img");
+      img.className = "book-thumb";
+      img.src = book.cover;
+      img.alt = book.title;
+      img.loading = "lazy";
+      top.appendChild(img);
+    }
+    const info = document.createElement("div");
+    const h3 = document.createElement("h3");
+    h3.className = "book-title";
+    h3.textContent = book.title;
+    const meta = document.createElement("p");
+    meta.className = "book-meta";
+    meta.textContent = [book.author, book.year].filter(Boolean).join(" · ");
+    info.append(h3, meta);
+    top.appendChild(info);
+    card.appendChild(top);
 
-      const info = document.createElement("div");
-      const h3 = document.createElement("h3");
-      h3.className = "book-title";
-      h3.textContent = book.title;
-      const meta = document.createElement("p");
-      meta.className = "book-meta";
-      meta.textContent = [book.author, book.year].filter(Boolean).join(" · ");
-      info.append(h3, meta);
-      top.appendChild(info);
-      card.appendChild(top);
-
+    if (book.isbn || book.lang) {
       const tags = document.createElement("div");
       tags.className = "book-tags";
       if (book.isbn) {
@@ -279,53 +296,78 @@
         t.textContent = book.lang.toUpperCase();
         tags.appendChild(t);
       }
-      if (tags.children.length) card.appendChild(tags);
+      card.appendChild(tags);
+    }
 
-      const actions = document.createElement("div");
-      actions.className = "book-actions";
+    const actions = document.createElement("div");
+    actions.className = "book-actions";
 
-      const copyBtn = document.createElement("button");
-      copyBtn.type = "button";
-      copyBtn.className = "btn-secondary";
-      copyBtn.textContent = I18N[currentLang].copySearchCmd;
-      copyBtn.addEventListener("click", async () => {
-        const query = book.isbn || book.title;
-        const ext = extFilter.value ? ` --ext ${extFilter.value}` : "";
-        const cmd = `zlib search "${query.replace(/"/g, '\\"')}"${ext} --json --count 5`;
-        await navigator.clipboard.writeText(cmd).catch(() => {});
-        copyBtn.textContent = I18N[currentLang].copied;
-        setTimeout(() => {
-          copyBtn.textContent = I18N[currentLang].copySearchCmd;
-        }, 1200);
+    if (opts.inShelf) {
+      const rmBtn = document.createElement("button");
+      rmBtn.type = "button";
+      rmBtn.className = "btn-secondary";
+      rmBtn.textContent = I18N[currentLang].remove;
+      rmBtn.addEventListener("click", opts.onRemove);
+      actions.appendChild(rmBtn);
+    } else {
+      const saveBtn = document.createElement("button");
+      saveBtn.type = "button";
+      saveBtn.className = "btn-secondary";
+      const already = isBookSaved(book);
+      saveBtn.textContent = already ? I18N[currentLang].savedInShelf : I18N[currentLang].saveToShelf;
+      saveBtn.disabled = already;
+      saveBtn.addEventListener("click", () => {
+        if (!isBookSaved(book)) {
+          savedShelf.unshift(book);
+          saveShelfToStorage();
+          saveBtn.textContent = I18N[currentLang].savedInShelf;
+          saveBtn.disabled = true;
+        }
       });
+      actions.appendChild(saveBtn);
+    }
 
-      const metaBtn = document.createElement("button");
-      metaBtn.type = "button";
-      metaBtn.className = "btn-primary";
-      metaBtn.textContent = I18N[currentLang].sendToMeta;
-      metaBtn.addEventListener("click", () => {
-        document.getElementById("meta-title").value = book.title || "";
-        document.getElementById("meta-author").value = book.author || "";
-        document.getElementById("meta-isbn").value = book.isbn || "";
-        updateMetaCommands();
-        document.getElementById("metadata-lab").scrollIntoView({ behavior: "smooth" });
-      });
+    const useBtn = document.createElement("button");
+    useBtn.type = "button";
+    useBtn.className = "btn-primary";
+    useBtn.textContent = I18N[currentLang].useDetails;
+    useBtn.addEventListener("click", () => {
+      document.getElementById("meta-title").value = book.title || "";
+      document.getElementById("meta-author").value = book.author || "";
+      document.getElementById("meta-isbn").value = book.isbn || "";
+      document.getElementById("meta-lang").value = book.lang || "";
+      document.getElementById("meta-date").value = book.year || "";
+      updateMetaCli();
+      document.getElementById("fix-book").scrollIntoView({ behavior: "smooth" });
+    });
+    actions.appendChild(useBtn);
 
-      actions.append(copyBtn, metaBtn);
-      card.appendChild(actions);
-      searchResults.appendChild(card);
+    card.appendChild(actions);
+    return card;
+  }
+
+  function renderBooks(items) {
+    searchResults.innerHTML = "";
+    if (!items.length) {
+      searchStatus.textContent = I18N[currentLang].noResults;
+      return;
+    }
+    searchStatus.textContent = I18N[currentLang].resultsCount.replace("{n}", String(items.length));
+    for (const book of items) {
+      searchResults.appendChild(createBookCard(book));
     }
   }
 
   async function runSearch(query) {
-    updateSearchCmd();
+    if (liveSearchCmd) {
+      liveSearchCmd.textContent = `zlib search "${query.replace(/"/g, '\\"')}" --json --count 10`;
+    }
     searchStatus.textContent = I18N[currentLang].searching;
     try {
-      const source = sourceFilter.value;
       let books = [];
-      if (source === "openlibrary") {
+      if (sourceFilter.value === "openlibrary") {
         const res = await fetch(`https://openlibrary.org/search.json?q=${encodeURIComponent(query)}&limit=9`);
-        if (!res.ok) throw new Error("HTTP " + res.status);
+        if (!res.ok) throw new Error();
         const data = await res.json();
         books = (data.docs || []).map((d) => ({
           title: d.title || "Untitled",
@@ -337,7 +379,7 @@
         }));
       } else {
         const res = await fetch(`https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(query)}&maxResults=9`);
-        if (!res.ok) throw new Error("HTTP " + res.status);
+        if (!res.ok) throw new Error();
         const data = await res.json();
         books = (data.items || []).map((item) => {
           const v = item.volumeInfo || {};
@@ -348,7 +390,7 @@
             year: v.publishedDate ? v.publishedDate.slice(0, 4) : "",
             isbn: isbnObj ? isbnObj.identifier : "",
             lang: v.language || "",
-            cover: v.imageLinks && v.imageLinks.thumbnail ? v.imageLinks.thumbnail.replace("http://", "https://") : ""
+            cover: v.imageLinks?.thumbnail ? v.imageLinks.thumbnail.replace("http://", "https://") : ""
           };
         });
       }
@@ -364,7 +406,27 @@
     if (q) runSearch(q);
   });
 
-  // Seed initial curated results from local covers so page opens with real content
+  document.querySelectorAll(".pill-btn[data-q]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      searchInput.value = btn.getAttribute("data-q");
+      runSearch(searchInput.value);
+    });
+  });
+
+  document.getElementById("export-shelf-btn").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(savedShelf, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "my-library.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+
+  document.getElementById("clear-shelf-btn").addEventListener("click", () => {
+    savedShelf = [];
+    saveShelfToStorage();
+  });
+
   renderBooks([
     {
       title: "Designing Data-Intensive Applications",
@@ -392,88 +454,66 @@
     }
   ]);
 
-  // 2. Local EPUB Metadata Reader (Zero-dependency ZIP Central Directory + DecompressionStream)
+  // 2. Real In-Browser EPUB Metadata Reader & Editor (using JSZip)
   const dropZone = document.getElementById("drop-zone");
   const epubInput = document.getElementById("epub-input");
-  const epubMetaOutput = document.getElementById("epub-meta-output");
+  const epubStatus = document.getElementById("epub-status");
+  const epubCurrentCard = document.getElementById("epub-current-card");
   const epubFields = document.getElementById("epub-fields");
+  const saveEpubBtn = document.getElementById("save-epub-btn");
+  const saveEpubHint = document.getElementById("save-epub-hint");
   const onlineMatchBox = document.getElementById("online-match-box");
 
-  async function readZipEntryText(buffer, matcher) {
-    const view = new DataView(buffer);
-    let eocdOffset = -1;
-    for (let i = buffer.byteLength - 22; i >= Math.max(0, buffer.byteLength - 65557); i--) {
-      if (view.getUint32(i, true) === 0x06054b50) {
-        eocdOffset = i;
-        break;
-      }
-    }
-    if (eocdOffset < 0) throw new Error("Invalid ZIP/EPUB");
+  let loadedZip = null;
+  let loadedOpfPath = "";
+  let loadedOpfXml = "";
+  let loadedFileName = "book.epub";
 
-    const cdSize = view.getUint32(eocdOffset + 12, true);
-    const cdOffset = view.getUint32(eocdOffset + 16, true);
-    const decoder = new TextDecoder("utf-8");
-    let offset = cdOffset;
-
-    while (offset < cdOffset + cdSize) {
-      if (view.getUint32(offset, true) !== 0x02014b50) break;
-      const compression = view.getUint16(offset + 10, true);
-      const compSize = view.getUint32(offset + 20, true);
-      const nameLen = view.getUint16(offset + 28, true);
-      const extraLen = view.getUint16(offset + 30, true);
-      const commentLen = view.getUint16(offset + 32, true);
-      const localHeaderOffset = view.getUint32(offset + 42, true);
-      const name = decoder.decode(new Uint8Array(buffer, offset + 46, nameLen));
-
-      if (matcher(name)) {
-        const lhNameLen = view.getUint16(localHeaderOffset + 26, true);
-        const lhExtraLen = view.getUint16(localHeaderOffset + 28, true);
-        const dataStart = localHeaderOffset + 30 + lhNameLen + lhExtraLen;
-        const compressed = new Uint8Array(buffer, dataStart, compSize);
-
-        if (compression === 0) return decoder.decode(compressed);
-        if (compression === 8 && typeof DecompressionStream !== "undefined") {
-          const ds = new DecompressionStream("deflate-raw");
-          const writer = ds.writable.getWriter();
-          writer.write(compressed);
-          writer.close();
-          const out = await new Response(ds.readable).arrayBuffer();
-          return decoder.decode(out);
-        }
-        throw new Error("Unsupported compression");
-      }
-      offset += 46 + nameLen + extraLen + commentLen;
-    }
-    return null;
+  function updateMetaCli() {
+    const title = document.getElementById("meta-title").value.trim();
+    const author = document.getElementById("meta-author").value.trim();
+    const isbn = document.getElementById("meta-isbn").value.trim();
+    const flags = [];
+    if (title) flags.push(`--title "${title.replace(/"/g, '\\"')}"`);
+    if (author) flags.push(`--authors "${author.replace(/"/g, '\\"')}"`);
+    if (isbn) flags.push(`--isbn "${isbn}"`);
+    flags.push("--dry-run --json");
+    document.getElementById("meta-cli-out").textContent = `zlib meta "./${loadedFileName}" ${flags.join(" ")}`;
   }
+
+  ["meta-title", "meta-author", "meta-publisher", "meta-isbn", "meta-lang", "meta-date"].forEach((id) => {
+    document.getElementById(id).addEventListener("input", updateMetaCli);
+  });
 
   async function handleEpubFile(file) {
     if (!file) return;
-    document.getElementById("meta-file-path").value = `./${file.name}`;
+    if (typeof JSZip === "undefined") {
+      epubStatus.textContent = "JSZip is still loading, please try again in a second.";
+      return;
+    }
+    loadedFileName = file.name;
+    epubStatus.textContent = "";
     try {
-      const buf = await file.arrayBuffer();
-      const containerXml = await readZipEntryText(buf, (n) => n === "META-INF/container.xml");
-      if (!containerXml) throw new Error("Missing container.xml");
+      loadedZip = await JSZip.loadAsync(file);
+      const containerFile = loadedZip.file("META-INF/container.xml");
+      if (!containerFile) throw new Error("Invalid EPUB: missing container.xml");
+      const containerXml = await containerFile.async("string");
       const parser = new DOMParser();
       const containerDoc = parser.parseFromString(containerXml, "application/xml");
-      const rootfile = containerDoc.querySelector("rootfile")?.getAttribute("full-path");
-      if (!rootfile) throw new Error("Missing OPF path");
+      loadedOpfPath = containerDoc.querySelector("rootfile")?.getAttribute("full-path") || "";
+      if (!loadedOpfPath || !loadedZip.file(loadedOpfPath)) throw new Error("Invalid EPUB: missing OPF");
 
-      const opfXml = await readZipEntryText(buf, (n) => n === rootfile);
-      const opfDoc = parser.parseFromString(opfXml, "application/xml");
-      const getDC = (tag) => {
-        const el = opfDoc.getElementsByTagNameNS("*", tag)[0];
-        return el ? el.textContent.trim() : "";
-      };
-
+      loadedOpfXml = await loadedZip.file(loadedOpfPath).async("string");
+      const opfDoc = parser.parseFromString(loadedOpfXml, "application/xml");
+      const getDC = (tag) => opfDoc.getElementsByTagNameNS("*", tag)[0]?.textContent.trim() || "";
       const identifiers = Array.from(opfDoc.getElementsByTagNameNS("*", "identifier")).map((n) => n.textContent.trim());
       const isbn = identifiers.find((v) => /^(97[89])?\d{9}[\dXx]$/.test(v.replace(/[-\s]/g, ""))) || "";
 
       const meta = {
         Title: getDC("title"),
         Author: getDC("creator"),
-        ISBN: isbn,
         Publisher: getDC("publisher"),
+        ISBN: isbn,
         Language: getDC("language"),
         Date: getDC("date")
       };
@@ -489,12 +529,18 @@
 
       document.getElementById("meta-title").value = meta.Title;
       document.getElementById("meta-author").value = meta.Author;
+      document.getElementById("meta-publisher").value = meta.Publisher;
       document.getElementById("meta-isbn").value = meta.ISBN;
-      epubMetaOutput.classList.remove("hidden");
-      updateMetaCommands();
+      document.getElementById("meta-lang").value = meta.Language;
+      document.getElementById("meta-date").value = meta.Date;
+
+      epubCurrentCard.classList.remove("hidden");
+      saveEpubBtn.disabled = false;
+      saveEpubHint.textContent = I18N[currentLang].saveEpubReady;
+      updateMetaCli();
     } catch (err) {
-      epubFields.innerHTML = `<dt>Error</dt><dd>${err.message}</dd>`;
-      epubMetaOutput.classList.remove("hidden");
+      epubStatus.textContent = err.message;
+      saveEpubBtn.disabled = true;
     }
   }
 
@@ -517,7 +563,7 @@
   });
   epubInput.addEventListener("change", () => handleEpubFile(epubInput.files[0]));
 
-  document.getElementById("lookup-online-btn").addEventListener("click", async () => {
+  document.getElementById("auto-find-meta-btn").addEventListener("click", async () => {
     const isbn = document.getElementById("meta-isbn").value.trim();
     const title = document.getElementById("meta-title").value.trim();
     const q = isbn ? `isbn:${isbn}` : title;
@@ -527,101 +573,118 @@
     try {
       const res = await fetch(`https://openlibrary.org/search.json?q=${encodeURIComponent(q)}&limit=1`);
       const data = await res.json();
-      const doc = data.docs && data.docs[0];
+      const doc = data.docs?.[0];
       if (!doc) {
         onlineMatchBox.textContent = I18N[currentLang].noResults;
         return;
       }
-      const matchIsbn = (doc.isbn && doc.isbn[0]) || isbn;
-      onlineMatchBox.innerHTML = `<strong>Open Library Match:</strong> ${doc.title || ""} — ${(doc.author_name && doc.author_name[0]) || ""} (${doc.first_publish_year || ""}) ${matchIsbn ? `[ISBN: ${matchIsbn}]` : ""}`;
-      if (doc.title && !document.getElementById("meta-title").value) document.getElementById("meta-title").value = doc.title;
-      if (doc.author_name?.[0] && !document.getElementById("meta-author").value) document.getElementById("meta-author").value = doc.author_name[0];
-      if (matchIsbn && !document.getElementById("meta-isbn").value) document.getElementById("meta-isbn").value = matchIsbn;
-      updateMetaCommands();
+      if (doc.title) document.getElementById("meta-title").value = doc.title;
+      if (doc.author_name?.[0]) document.getElementById("meta-author").value = doc.author_name[0];
+      if (doc.publisher?.[0]) document.getElementById("meta-publisher").value = doc.publisher[0];
+      if (doc.isbn?.[0]) document.getElementById("meta-isbn").value = doc.isbn[0];
+      if (doc.language?.[0]) document.getElementById("meta-lang").value = doc.language[0];
+      if (doc.first_publish_year) document.getElementById("meta-date").value = String(doc.first_publish_year);
+      onlineMatchBox.textContent = `✓ ${doc.title || ""} — ${doc.author_name?.[0] || ""}`;
+      updateMetaCli();
     } catch {
       onlineMatchBox.textContent = I18N[currentLang].searchErr;
     }
   });
 
-  function updateMetaCommands() {
-    const file = document.getElementById("meta-file-path").value.trim() || "./books/book.epub";
-    const title = document.getElementById("meta-title").value.trim();
-    const author = document.getElementById("meta-author").value.trim();
-    const isbn = document.getElementById("meta-isbn").value.trim();
-    const dryRun = document.getElementById("meta-dry-run").checked;
+  saveEpubBtn.addEventListener("click", async () => {
+    if (!loadedZip || !loadedOpfPath) return;
+    const parser = new DOMParser();
+    const opfDoc = parser.parseFromString(loadedOpfXml, "application/xml");
+    const metadataEl = opfDoc.getElementsByTagNameNS("*", "metadata")[0];
+    if (!metadataEl) return;
 
-    const flags = [];
-    if (title) flags.push(`--title "${title.replace(/"/g, '\\"')}"`);
-    if (author) flags.push(`--authors "${author.replace(/"/g, '\\"')}"`);
-    if (isbn) flags.push(`--isbn "${isbn}"`);
-    if (dryRun && flags.length) flags.push("--dry-run");
-    flags.push("--json");
+    const dcNS = "http://purl.org/dc/elements/1.1/";
+    const setDC = (tag, val) => {
+      if (!val) return;
+      let el = opfDoc.getElementsByTagNameNS("*", tag)[0];
+      if (!el) {
+        el = opfDoc.createElementNS(dcNS, `dc:${tag}`);
+        metadataEl.appendChild(el);
+      }
+      el.textContent = val;
+    };
 
-    document.getElementById("meta-cli-out").textContent = `zlib meta "${file}" ${flags.join(" ")}`;
+    const newTitle = document.getElementById("meta-title").value.trim();
+    setDC("title", newTitle);
+    setDC("creator", document.getElementById("meta-author").value.trim());
+    setDC("publisher", document.getElementById("meta-publisher").value.trim());
+    setDC("language", document.getElementById("meta-lang").value.trim());
+    setDC("date", document.getElementById("meta-date").value.trim());
 
-    const mcpArgs = { file_path: file };
-    if (title) mcpArgs.title = title;
-    if (author) mcpArgs.authors = [author];
-    if (isbn) mcpArgs.isbn = isbn;
-    mcpArgs.dry_run = dryRun;
-    document.getElementById("meta-mcp-out").textContent = JSON.stringify(mcpArgs, null, 2);
-  }
+    const newIsbn = document.getElementById("meta-isbn").value.trim();
+    if (newIsbn) {
+      const idEl = opfDoc.createElementNS(dcNS, "dc:identifier");
+      idEl.textContent = newIsbn;
+      metadataEl.appendChild(idEl);
+    }
 
-  ["meta-file-path", "meta-title", "meta-author", "meta-isbn", "meta-dry-run"].forEach((id) => {
-    document.getElementById(id).addEventListener("input", updateMetaCommands);
+    const updatedOpf = new XMLSerializer().serializeToString(opfDoc);
+    loadedZip.file(loadedOpfPath, updatedOpf);
+
+    // Ensure mimetype stays uncompressed (STORE) per EPUB spec
+    const mimeFile = loadedZip.file("mimetype");
+    if (mimeFile) {
+      const mimeText = await mimeFile.async("string");
+      loadedZip.file("mimetype", mimeText, { compression: "STORE" });
+    }
+
+    const outBlob = await loadedZip.generateAsync({ type: "blob", mimeType: "application/epub+zip" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(outBlob);
+    const safeName = (newTitle || loadedFileName.replace(/\.epub$/i, "")).replace(/[\\/:*?"<>|]/g, " ").trim();
+    a.download = `${safeName}.epub`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    saveEpubHint.textContent = I18N[currentLang].epubSavedOk;
   });
-  updateMetaCommands();
 
-  // 3. Skill Studio
+  // 3. Kindle Email Helper
+  function updateKindleHelper() {
+    const email = document.getElementById("simple-kindle-email").value.trim();
+    const ext = document.getElementById("simple-file-ext").value;
+    const msg = document.getElementById("format-check-msg");
+    const btn = document.getElementById("mailto-kindle-btn");
+
+    if (ext === "epub") msg.textContent = I18N[currentLang].fmtEpubOk;
+    else if (ext === "pdf") msg.textContent = I18N[currentLang].fmtPdfOk;
+    else msg.textContent = I18N[currentLang].fmtMobiWarn;
+
+    btn.href = `mailto:${encodeURIComponent(email)}?subject=Send%20to%20Kindle`;
+  }
+  document.getElementById("simple-kindle-email").addEventListener("input", updateKindleHelper);
+  document.getElementById("simple-file-ext").addEventListener("change", updateKindleHelper);
+
+  // 4. Developer Mode Studio (hidden by default)
   const studioParams = document.getElementById("studio-params");
   const studioCmdOut = document.getElementById("studio-cmd-out");
   let activeCmd = "search";
 
-  const CMD_SPECS = {
-    search: [
-      { id: "q", labelAr: "عبارة البحث", labelEn: "Query", def: "golang" },
-      { id: "ext", labelAr: "الصيغة (--ext)", labelEn: "Format (--ext)", def: "epub" },
-      { id: "count", labelAr: "العدد (--count)", labelEn: "Count (--count)", def: "10" }
-    ],
-    download: [
-      { id: "id", labelAr: "المعرّف (id:hash)", labelEn: "Book ID (id:hash)", def: "115066162:e9f13b" },
-      { id: "dir", labelAr: "مجلد الحفظ (--dir)", labelEn: "Folder (--dir)", def: "./books" }
-    ],
-    favorites: [{ id: "page", labelAr: "الصفحة (--page)", labelEn: "Page (--page)", def: "1" }],
-    history: [
-      { id: "page", labelAr: "الصفحة (--page)", labelEn: "Page (--page)", def: "1" },
-      { id: "format", labelAr: "الصيغة (--format)", labelEn: "Format (--format)", def: "epub" }
-    ],
-    profile: [],
-    doctor: []
-  };
-
   function buildStudioCmd() {
     const val = (id) => document.getElementById(`sp-${id}`)?.value.trim() || "";
-    if (activeCmd === "search") {
-      const ext = val("ext") ? ` --ext ${val("ext")}` : "";
-      const cnt = val("count") ? ` --count ${val("count")}` : "";
-      studioCmdOut.textContent = `zlib search "${val("q") || "golang"}"${ext}${cnt} --json`;
-    } else if (activeCmd === "download") {
-      const dir = val("dir") ? ` --dir "${val("dir")}"` : "";
-      studioCmdOut.textContent = `zlib download "${val("id") || "115066162:e9f13b"}"${dir} --json`;
-    } else if (activeCmd === "favorites") {
-      studioCmdOut.textContent = `zlib favorites --page ${val("page") || "1"} --json`;
-    } else if (activeCmd === "history") {
-      const fmt = val("format") ? ` --format ${val("format")}` : "";
-      studioCmdOut.textContent = `zlib history --page ${val("page") || "1"}${fmt} --json`;
-    } else {
-      studioCmdOut.textContent = `zlib ${activeCmd} --json`;
-    }
+    if (activeCmd === "search") studioCmdOut.textContent = `zlib search "${val("q") || "golang"}" --json --count 10`;
+    else if (activeCmd === "download") studioCmdOut.textContent = `zlib download "${val("id") || "115066162:e9f13b"}" --json`;
+    else if (activeCmd === "favorites") studioCmdOut.textContent = `zlib favorites --page ${val("page") || "1"} --json`;
+    else studioCmdOut.textContent = `zlib ${activeCmd} --json`;
   }
 
   function renderStudioParams() {
+    if (!studioParams) return;
     studioParams.innerHTML = "";
-    const fields = CMD_SPECS[activeCmd] || [];
-    for (const f of fields) {
+    const specs = {
+      search: [{ id: "q", label: "Query", def: "golang" }],
+      download: [{ id: "id", label: "id:hash", def: "115066162:e9f13b" }],
+      favorites: [{ id: "page", label: "Page", def: "1" }],
+      doctor: []
+    };
+    for (const f of specs[activeCmd] || []) {
       const label = document.createElement("label");
       const span = document.createElement("span");
-      span.textContent = currentLang === "ar" ? f.labelAr : f.labelEn;
+      span.textContent = f.label;
       const input = document.createElement("input");
       input.type = "text";
       input.id = `sp-${f.id}`;
@@ -642,51 +705,21 @@
     });
   });
 
-  // Skill File Viewer
   const skillSelect = document.getElementById("skill-select");
   const skillContent = document.getElementById("skill-content");
-  const skillRawLink = document.getElementById("skill-raw-link");
-
   async function loadSkillFile(name) {
-    const path = `.agents/skills/${name}/SKILL.md`;
-    skillRawLink.href = path;
-    skillContent.textContent = "Loading...";
     try {
-      const res = await fetch(path);
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      skillContent.textContent = await res.text();
+      const res = await fetch(`.agents/skills/${name}/SKILL.md`);
+      skillContent.textContent = res.ok ? await res.text() : "Unavailable";
     } catch {
-      skillContent.textContent = `Could not load ${path} via fetch.`;
+      skillContent.textContent = "Unavailable";
     }
   }
-
-  skillSelect.addEventListener("change", () => loadSkillFile(skillSelect.value));
-  loadSkillFile("zlib");
-
-  // 4. Kindle SMTP Builder
-  function updateKindleEnv() {
-    const host = document.getElementById("smtp-host").value.trim() || "smtp.gmail.com";
-    const port = Number(document.getElementById("smtp-port").value) || 587;
-    const user = document.getElementById("smtp-user").value.trim() || "you@example.com";
-    const to = document.getElementById("kindle-to").value.trim() || "name@kindle.com";
-    const sec = port === 465 ? "tls" : "starttls";
-    document.getElementById("kindle-env-out").textContent = [
-      `ZLIB_SMTP_HOST=${host}`,
-      `ZLIB_SMTP_PORT=${port}`,
-      `ZLIB_SMTP_SECURITY=${sec}`,
-      `ZLIB_SMTP_USER=${user}`,
-      `ZLIB_KINDLE_TO=${to}`,
-      `# Set ZLIB_SMTP_PWD via: zlib kindle config`,
-      `zlib kindle send "./books/book.epub"`
-    ].join("\n");
+  if (skillSelect) {
+    skillSelect.addEventListener("change", () => loadSkillFile(skillSelect.value));
+    loadSkillFile("zlib");
   }
 
-  ["smtp-host", "smtp-port", "smtp-user", "kindle-to"].forEach((id) => {
-    document.getElementById(id).addEventListener("input", updateKindleEnv);
-  });
-  updateKindleEnv();
-
-  // Init
   applyTheme(currentTheme);
   applyLang(currentLang);
 })();
