@@ -47,7 +47,7 @@ result, check the failure before retrying to avoid duplicate messages.
 | SMTP timeout / connection failure | Check the host, port and network; `ZLIB_PROXY` affects HTTP requests, not SMTP |
 | Unsupported attachment | Report the CLI rejection; do not rename an extension to bypass validation |
 | Attachment too large | Report the size error; encoding adds overhead to the SMTP message |
-| Send succeeded, book missing | Check recipient, Amazon's approved sender list and any delivery ressonse email |
+| Send succeeded, book missing | Check recipient, Amazon's approved sender list and any delivery response email |
 
 The current CLI validates file types and size before sending. It rejects MOBI.
 From v0.0.11, `smtp_security` selects `tls` (SSL/TLS on connect) or `starttls`.

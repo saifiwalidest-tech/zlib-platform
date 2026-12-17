@@ -195,6 +195,7 @@
     applyTheme(currentTheme === "light" ? "dark" : "light");
   });
 
+  // Copy helper
   document.addEventListener("click", async (e) => {
     const btn = e.target.closest(".btn-copy[data-copy-target]");
     if (!btn) return;
@@ -212,6 +213,7 @@
     }
   });
 
+  // 1. Book Explorer
   const searchForm = document.getElementById("search-form");
   const searchInput = document.getElementById("search-input");
   const extFilter = document.getElementById("ext-filter");
@@ -362,6 +364,7 @@
     if (q) runSearch(q);
   });
 
+  // Seed initial curated results from local covers so page opens with real content
   renderBooks([
     {
       title: "Designing Data-Intensive Applications",
@@ -389,6 +392,7 @@
     }
   ]);
 
+  // 2. Local EPUB Metadata Reader (Zero-dependency ZIP Central Directory + DecompressionStream)
   const dropZone = document.getElementById("drop-zone");
   const epubInput = document.getElementById("epub-input");
   const epubMetaOutput = document.getElementById("epub-meta-output");
@@ -568,6 +572,7 @@
   });
   updateMetaCommands();
 
+  // 3. Skill Studio
   const studioParams = document.getElementById("studio-params");
   const studioCmdOut = document.getElementById("studio-cmd-out");
   let activeCmd = "search";
@@ -637,6 +642,7 @@
     });
   });
 
+  // Skill File Viewer
   const skillSelect = document.getElementById("skill-select");
   const skillContent = document.getElementById("skill-content");
   const skillRawLink = document.getElementById("skill-raw-link");
@@ -657,6 +663,7 @@
   skillSelect.addEventListener("change", () => loadSkillFile(skillSelect.value));
   loadSkillFile("zlib");
 
+  // 4. Kindle SMTP Builder
   function updateKindleEnv() {
     const host = document.getElementById("smtp-host").value.trim() || "smtp.gmail.com";
     const port = Number(document.getElementById("smtp-port").value) || 587;
@@ -679,6 +686,7 @@
   });
   updateKindleEnv();
 
+  // Init
   applyTheme(currentTheme);
   applyLang(currentLang);
 })();

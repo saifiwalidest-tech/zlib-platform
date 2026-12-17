@@ -87,6 +87,7 @@ html[lang="en"] body {
   margin-inline: auto;
 }
 
+/* Header */
 .site-header {
   position: sticky;
   top: 0;
@@ -159,6 +160,7 @@ html[lang="en"] body {
   gap: 0.5rem;
 }
 
+/* Buttons & Inputs */
 button,
 input,
 select {
@@ -222,6 +224,7 @@ select {
   border-color: var(--accent);
 }
 
+/* Hero */
 .hero {
   padding-block: 4rem 3.5rem;
   border-bottom: 1px solid var(--border);
@@ -304,6 +307,7 @@ html[lang="en"] .hero h1 {
   color: var(--ink-muted);
 }
 
+/* Sections */
 .section {
   padding-block: 3.75rem;
 }
@@ -342,6 +346,7 @@ html[lang="en"] .hero h1 {
   font-size: 0.95rem;
 }
 
+/* Search Bar */
 .search-bar {
   display: grid;
   grid-template-columns: 1fr auto auto auto;
@@ -403,6 +408,7 @@ a:focus-visible {
   margin-bottom: 1rem;
 }
 
+/* Books Grid */
 .books-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -474,6 +480,7 @@ a:focus-visible {
   padding: 0.45rem 0.65rem;
 }
 
+/* Panels & Lab */
 .lab-grid,
 .studio-layout {
   display: grid;
@@ -609,6 +616,7 @@ a:focus-visible {
   font-size: 0.88rem;
 }
 
+/* Skill Studio */
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -696,6 +704,7 @@ a:focus-visible {
   color: var(--ink-muted);
 }
 
+/* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
   padding-block: 1.75rem;

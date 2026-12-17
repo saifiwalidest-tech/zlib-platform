@@ -40,7 +40,7 @@ the non-interactive forms below.
 | Recommendations | `zlib recommended --json` | Array of books |
 | Popular books | `zlib most-popular --json` | Array of books |
 | Download history | `zlib history --json --page 1` | Object with `items`, `page`, `total_pages`; an empty page has `"items": []` |
-| Account or quota | `zlib profile --json --page 1` | Account fields and quota fields |
+| Account or quota | `zlib profile --json` | Account fields and quota fields |
 | Available domains | `zlib doctor --json` | Array of available domain checks; `[]` with a non-zero exit when none is reachable |
 
 Use `--page` to continue search, saved books or history. Recommendations and popular
