@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maktaba Z-Lib | منصة المكتبة الذكية والمهارات</title>
+  <meta name="description" content="منصة ثنائية اللغة لإدارة الكتب الرقمية والبيانات الوصفية ومهارات zlib و kindle و metadata." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">تخطي إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Maktaba Z-Lib Home">
+        <img src="assets/logo-light.svg" alt="zlib" class="brand-logo logo-light" width="96" height="32" />
+        <img src="assets/logo-dark.svg" alt="zlib" class="brand-logo logo-dark" width="96" height="32" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub" data-i18n="brandSub">منصة المهارات والمكتبة</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#explorer" data-i18n="navExplorer">البحث والفهرس</a>
+        <a href="#metadata-lab" data-i18n="navMetadata">مختبر البيانات</a>
+        <a href="#skill-studio" data-i18n="navStudio">استوديو المهارات</a>
+        <a href="#delivery" data-i18n="navDelivery">Kindle و OPDS</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="btn-ghost" aria-label="Switch language">
+          <span class="lang-badge">EN</span>
+        </button>
+        <button type="button" id="theme-toggle" class="btn-ghost" aria-label="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">مدمجة مع مهارات zlib · metadata · kindle · zlib-tui</p>
+          <h1 data-i18n="heroTitle">مكتبتك الرقمية، من البحث حتى القارئ في مكان واحد.</h1>
+          <p class="lead" data-i18n="heroLead">
+            منصة عملية مبنية على حزمة مهارات <strong>zlib</strong>: ابحث في الفهارس المفتوحة، افحص ملفات EPUB محلياً في متصفحك، ولّد أوامر CLI و MCP بدقة، وجهّز إعدادات Kindle و OPDS دون مغادرة الصفحة.
+          </p>
+          <div class="hero-cta">
+            <a href="#explorer" class="btn-primary" data-i18n="heroBtnSearch">ابدأ البحث عن كتاب</a>
+            <a href="#metadata-lab" class="btn-secondary" data-i18n="heroBtnMeta">افحص ملف EPUB محلياً</a>
+          </div>
+        </div>
+
+        <div class="hero-shelf" aria-label="Featured book covers">
+          <div class="shelf-track">
+            <figure class="cover-card"><img src="assets/covers/11390745.jpg" alt="Book cover 1" loading="eager" /></figure>
+            <figure class="cover-card"><img src="assets/covers/19288013.jpg" alt="Book cover 2" loading="eager" /></figure>
+            <figure class="cover-card"><img src="assets/covers/27462851.jpg" alt="Book cover 3" loading="eager" /></figure>
+            <figure class="cover-card"><img src="assets/covers/30948117.jpg" alt="Book cover 4" loading="eager" /></figure>
+            <figure class="cover-card"><img src="assets/covers/41003377.jpg" alt="Book cover 5" loading="eager" /></figure>
+            <figure class="cover-card"><img src="assets/covers/55190322.jpg" alt="Book cover 6" loading="eager" /></figure>
+          </div>
+          <p class="shelf-caption" data-i18n="shelfCaption">أغلفة من مستودع zlib المرفق — انقر على أي كتاب في الفهرس لتوليد أمر التحميل.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="explorer" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="expKicker">01 · مهارة zlib</p>
+            <h2 data-i18n="expTitle">مستكشف الكتب وتوليد أوامر البحث</h2>
+          </div>
+          <p class="section-desc" data-i18n="expDesc">
+            بحث مباشر عبر Open Library و Google Books لاستخراج العناوين، المؤلفين، وسنوات النشر و ISBN، مع توليد أمر <code>zlib search</code> المطابق.
+          </p>
+        </div>
+
+        <form id="search-form" class="search-bar">
+          <label for="search-input" class="sr-only" data-i18n="searchLabel">ابحث بالعنوان أو المؤلف أو ISBN</label>
+          <input id="search-input" type="search" required placeholder="مثال: Designing Data-Intensive Applications أو ابن خلدون أو 9781449373320" data-i18n-placeholder="searchPlaceholder" />
+          <select id="ext-filter" aria-label="Format filter">
+            <option value="" data-i18n="optAllFmt">كل الصيغ</option>
+            <option value="epub">EPUB</option>
+            <option value="pdf">PDF</option>
+            <option value="mobi">MOBI</option>
+            <option value="azw3">AZW3</option>
+          </select>
+          <select id="source-filter" aria-label="Catalog source">
+            <option value="openlibrary">Open Library</option>
+            <option value="googlebooks">Google Books</option>
+          </select>
+          <button type="submit" class="btn-primary" data-i18n="searchBtn">بحث</button>
+        </form>
+
+        <div class="cli-mirror">
+          <span class="cli-label" data-i18n="cliEquivalent">الأمر المكافئ في zlib CLI:</span>
+          <code id="live-search-cmd">zlib search "Designing Data-Intensive Applications" --json --count 10</code>
+          <button type="button" class="btn-copy" data-copy-target="live-search-cmd" data-i18n="copy">نسخ</button>
+        </div>
+
+        <div id="search-status" class="status-line" role="status" aria-live="polite"></div>
+        <div id="search-results" class="books-grid"></div>
+      </div>
+    </section>
+
+    <section id="metadata-lab" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="metaKicker">02 · مهارة metadata</p>
+            <h2 data-i18n="metaTitle">مختبر فحص ومطابقة البيانات الوصفية (EPUB)</h2>
+          </div>
+          <p class="section-desc" data-i18n="metaDesc">
+            اقرأ ملف <code>.epub</code> محلياً داخل المتصفح دون رفعه لأي خادم، قارنه مع Open Library وفق خطوات مهارة <code>metadata</code> الأربع، وانسخ أمر التعديل الآمن.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <div class="panel">
+            <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Select EPUB file">
+              <input type="file" id="epub-input" accept=".epub" hidden />
+              <p class="drop-title" data-i18n="dropTitle">اسحب ملف EPUB هنا أو انقر للاختيار</p>
+              <p class="drop-sub" data-i18n="dropSub">يتم فحص الملف محلياً بالكامل (META-INF/container.xml → content.opf)</p>
+            </div>
+
+            <div id="epub-meta-output" class="meta-table-wrap hidden">
+              <h3 data-i18n="fileHolds">ما يحتويه الملف حالياً</h3>
+              <dl id="epub-fields" class="meta-dl"></dl>
+              <div class="lab-actions">
+                <button type="button" id="lookup-online-btn" class="btn-primary" data-i18n="lookupOnline">مطابقة عبر الإنترنت (Open Library)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="metaCmdBuilder">منشئ أمر تعديل البيانات الوصفية</h3>
+            <div class="form-grid">
+              <label>
+                <span data-i18n="lblFilePath">مسار الملف</span>
+                <input type="text" id="meta-file-path" value="./books/book.epub" />
+              </label>
+              <label>
+                <span data-i18n="lblTitle">العنوان</span>
+                <input type="text" id="meta-title" placeholder="Title" />
+              </label>
+              <label>
+                <span data-i18n="lblAuthor">المؤلف</span>
+                <input type="text" id="meta-author" placeholder="Author" />
+              </label>
+              <label>
+                <span data-i18n="lblIsbn">ISBN</span>
+                <input type="text" id="meta-isbn" placeholder="978..." />
+              </label>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="meta-dry-run" checked />
+              <span data-i18n="lblDryRun">معاينة آمنة أولاً (--dry-run / dry_run: true)</span>
+            </label>
+
+            <div class="code-box">
+              <div class="code-box-head">
+                <span>CLI (zlib meta)</span>
+                <button type="button" class="btn-copy" data-copy-target="meta-cli-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="meta-cli-out">zlib meta "./books/book.epub" --json</code></pre>
+            </div>
+
+            <div class="code-box">
+              <div class="code-box-head">
+                <span>MCP (edit_metadata)</span>
+                <button type="button" class="btn-copy" data-copy-target="meta-mcp-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="meta-mcp-out">{}</code></pre>
+            </div>
+
+            <div id="online-match-box" class="match-box hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill-studio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="studioKicker">03 · حزمة .agents/skills</p>
+            <h2 data-i18n="studioTitle">استوديو المهارات المدمجة</h2>
+          </div>
+          <p class="section-desc" data-i18n="studioDesc">
+            استعرض المهارات الأربع المرفقة مع المشروع، ولّد الأوامر غير التفاعلية (Non-interactive JSON)، وافحص رموز الخروج ومعانيها.
+          </p>
+        </div>
+
+        <div class="studio-layout">
+          <div class="panel">
+            <h3 data-i18n="cmdStudioTitle">مولّد أوامر zlib التفاعلي</h3>
+            <div class="tabs" role="tablist">
+              <button type="button" class="tab-btn active" data-cmd="search">search</button>
+              <button type="button" class="tab-btn" data-cmd="download">download</button>
+              <button type="button" class="tab-btn" data-cmd="favorites">favorites</button>
+              <button type="button" class="tab-btn" data-cmd="history">history</button>
+              <button type="button" class="tab-btn" data-cmd="profile">profile</button>
+              <button type="button" class="tab-btn" data-cmd="doctor">doctor</button>
+            </div>
+
+            <div id="studio-params" class="form-grid"></div>
+
+            <div class="code-box">
+              <div class="code-box-head">
+                <span data-i18n="generatedCmd">الأمر الناتج</span>
+                <button type="button" class="btn-copy" data-copy-target="studio-cmd-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="studio-cmd-out"></code></pre>
+            </div>
+
+            <div class="exit-codes">
+              <h4 data-i18n="exitCodesTitle">رموز الخروج المعتمدة في المهارة</h4>
+              <ul>
+                <li><code>0</code> — <span data-i18n="exit0">نجاح العملية وإرجاع JSON صالح.</span></li>
+                <li><code>3</code> — <span data-i18n="exit3">انتهت الجلسة: يجب تشغيل <code>zlib login</code> في الطرفية.</span></li>
+                <li><code>4</code> — <span data-i18n="exit4">مشكلة شبكة أو نطاق: شغّل <code>zlib doctor --json</code>.</span></li>
+                <li><code>5</code> — <span data-i18n="exit5">تم حفظ الكتاب لكن فشل الإرسال إلى Kindle/WeRead.</span></li>
+                <li><code>130</code> — <span data-i18n="exit130">تم إلغاء العملية من المستخدم.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="skill-viewer-head">
+              <h3 data-i18n="skillFilesTitle">مستعرض ملفات المهارات (SKILL.md)</h3>
+              <select id="skill-select" aria-label="Select skill">
+                <option value="zlib">zlib/SKILL.md</option>
+                <option value="metadata">metadata/SKILL.md</option>
+                <option value="kindle">kindle/SKILL.md</option>
+                <option value="zlib-tui">zlib-tui/SKILL.md</option>
+              </select>
+            </div>
+            <div class="skill-actions">
+              <a id="skill-raw-link" href=".agents/skills/zlib/SKILL.md" download class="btn-secondary" data-i18n="downloadSkill">تحميل ملف المهارة</a>
+              <button type="button" class="btn-copy" data-copy-target="skill-content" data-i18n="copySkill">نسخ النص</button>
+            </div>
+            <pre class="skill-pre"><code id="skill-content">Loading...</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="delKicker">04 · التوصيل والقراءة</p>
+            <h2 data-i18n="delTitle">إعداد Kindle SMTP و OPDS</h2>
+          </div>
+          <p class="section-desc" data-i18n="delDesc">
+            جهّز متغيرات البيئة اللازمة لإرسال الكتب إلى Kindle (مع التحقق من قيود الصيغ والأمان)، أو اربط قارئك عبر OPDS.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <div class="panel">
+            <h3 data-i18n="kindleBuilder">مولّد إعدادات Kindle SMTP</h3>
+            <div class="form-grid">
+              <label>
+                <span data-i18n="smtpHost">خادم SMTP</span>
+                <input type="text" id="smtp-host" value="smtp.gmail.com" />
+              </label>
+              <label>
+                <span data-i18n="smtpPort">المنفذ (465 TLS / 587 STARTTLS)</span>
+                <input type="number" id="smtp-port" value="587" />
+              </label>
+              <label>
+                <span data-i18n="smtpUser">بريد المرسل</span>
+                <input type="email" id="smtp-user" placeholder="you@example.com" />
+              </label>
+              <label>
+                <span data-i18n="kindleAddr">بريد Kindle المستلم</span>
+                <input type="email" id="kindle-to" placeholder="name@kindle.com" />
+              </label>
+            </div>
+            <div class="code-box">
+              <div class="code-box-head">
+                <span>~/.config/zlib/.env &amp; CLI</span>
+                <button type="button" class="btn-copy" data-copy-target="kindle-env-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="kindle-env-out"></code></pre>
+            </div>
+            <p class="note-warn" data-i18n="kindleNote">
+              تنبيه المهارة: أداة <code>zlib kindle send</code> ترفض ملفات MOBI وتتحقق من TLS/STARTTLS قبل الإرسال. لا تشارك كلمة مرور SMTP أبداً في المحادثات.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="opdsTitle">البث المحلي للقراءات (OPDS) وتشخيص الشبكة</h3>
+            <p data-i18n="opdsText">
+              شغّل خادم OPDS المحلي لتصفح الكتب مباشرة من تطبيقات القراءة مثل KOReader أو Moon+ Reader أو KyBook:
+            </p>
+            <div class="code-box">
+              <div class="code-box-head">
+                <span>OPDS &amp; Doctor</span>
+                <button type="button" class="btn-copy" data-copy-target="opds-cmd-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="opds-cmd-out">zlib doctor --json
+zlib opds --addr 0.0.0.0:8080</code></pre>
+            </div>
+            <h4 data-i18n="installTitle">تثبيت أداة zlib</h4>
+            <div class="code-box">
+              <div class="code-box-head">
+                <span>macOS / Linux / Windows</span>
+                <button type="button" class="btn-copy" data-copy-target="install-cmd-out" data-i18n="copy">نسخ</button>
+              </div>
+              <pre><code id="install-cmd-out">brew install heartleo/tap/zlib-cli
+# OR Linux/macOS:
+curl -fsSL https://raw.githubusercontent.com/heartleo/zlib/main/install.sh | sh
+# OR Windows:
+winget install --id heartleo.zlib --exact</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">Maktaba Z-Lib — منصة مخصصة مدمجة مع مهارات zlib، مبنية بـ HTML/CSS/JS خالصة ومستضافة على GitHub Pages.</p>
+      <div class="footer-links">
+        <a href=".agents/skills/zlib/SKILL.md" target="_blank" rel="noopener">zlib Skill</a>
+        <a href=".agents/skills/metadata/SKILL.md" target="_blank" rel="noopener">metadata Skill</a>
+        <a href=".agents/skills/kindle/SKILL.md" target="_blank" rel="noopener">kindle Skill</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
